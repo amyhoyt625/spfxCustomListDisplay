@@ -1,0 +1,201 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.getSpListItems {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.welcome {
+  text-align: center;
+}
+
+.container {
+  padding: 1em;
+  background-color: black;
+}
+
+.row {
+  margin-bottom: 1em;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link);
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered);
+    }
+  }
+}
+
+.header {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  margin-bottom: 1em;
+  border-radius: 4px;
+}
+
+.headerContent {
+  max-width: 100%;
+  margin: 0;
+}
+
+.welcomeTitle {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  color: black;
+  margin-bottom: 8px;
+}
+
+.welcomeText {
+  font-size: 16px;
+  color: black;
+  margin: 0;
+}
+
+.listSection {
+  padding: 0;
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.productCard {
+  background: white;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 5px 10px #0078d4;
+  transition: transform 0.2s, box-shadow 0.2s;
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px #9bd4ff;
+  }
+}
+
+.cardTitle {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #323130;
+  border-bottom: 2px solid #0078d4;
+  padding-bottom: 8px;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cardField {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #605e5c;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.fieldValue {
+  font-size: 14px;
+  color: #323130;
+  word-wrap: break-word;
+}
+
+
+.addItemSection {
+  background: white;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.formTitle {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #323130;
+}
+
+.formGroup {
+  margin-bottom: 16px;
+}
+
+.formLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 6px;
+}
+
+.formInput,
+.formTextarea {
+  width: 95%;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #8a8886;
+  border-radius: 4px;
+  font-family: inherit;
+  
+  &:focus {
+    outline: none;
+    border-color: #0078d4;
+    box-shadow: 0 0 0 1px #0078d4;
+  }
+}
+
+.formTextarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.addButton {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  
+  &:hover {
+    background-color: #09467c;
+  }
+  
+  &:active {
+    background-color: #005a9e;
+  }
+}
+
+.formMessage {
+  margin-top: 12px;
+  font-size: 14px;
+  min-height: 20px;
+}
